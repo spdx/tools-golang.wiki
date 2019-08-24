@@ -15,7 +15,7 @@ Finally, these libraries are utilised to add RDF support:
 
 After finalising the libraries, I went through the [documentation](https://godoc.org/github.com/presbrey/goraptor) of goraptor in more detail to figure out how to implement the parser libraries. I also referred to (previous version)[https://github.com/spdx/ATTIC-tools-go] of tools, based on previous versions of specification to get an understanding on how RDF support should be added to the tools. 
 
-As guided by the mentors, I worked on and implemented everything in a separate repository [undersanding-goraptor](https://github.com/abhishekspeer/understanding-goraptor) throughout the project period and made pull requests to https://github.com/spdx/tools-golang as I implemented different features. Please find the list of all the [commits]( https://github.com/abhishekspeer/understanding-goraptor/commits/master?author=abhishekspeer .) I made to this repository and the list of pull requests made in tools-golang by me during Google Summer of Code 2019 below:
+As guided by the mentors, I worked on and implemented everything in a separate repository [undersanding-goraptor](https://github.com/abhishekspeer/understanding-goraptor) throughout the project period and made pull requests to https://github.com/spdx/tools-golang as I implemented different features. Please find the list of all the [commits]( https://github.com/abhishekspeer/understanding-goraptor/commits/master?author=abhishekspeer) I made to this repository and the list of pull requests made in tools-golang by me during Google Summer of Code 2019 below:
 
 * https://github.com/spdx/tools-golang/pull/13
 
